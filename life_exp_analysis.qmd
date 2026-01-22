@@ -1,0 +1,8 @@
+---
+title: "life_exp_analysis"
+editor: visual
+date: today
+format: html
+---
+
+library(gapminder)
